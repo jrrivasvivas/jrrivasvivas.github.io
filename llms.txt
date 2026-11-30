@@ -1,0 +1,16 @@
+# Jose Roberto Rivas
+
+> Telecommunications Engineer. I connect telecommunications, data analytics, and technical operations to solve complex infrastructure and business problems.
+
+## Portfolio
+
+- [Home](https://joseroberto.net/): Profile and experience.
+- [Project index](https://joseroberto.net/projects/): Concepts, personal engineering work, and learning labs.
+- [Network Fault Analytics](https://joseroberto.net/projects/network-analytics.html): Concept · Case study. A proposed method for exploring how network alarms relate across time and location.
+- [Linux Infrastructure & Observability](https://joseroberto.net/projects/infrastructure-observability.html): Personal engineering project. A personal lab exploring Linux services, secure access, event logging, and diagnosis.
+- [Applied Machine Learning Foundations](https://joseroberto.net/projects/applied-ml.html): Learning lab. A structured learning path for building and evaluating models with Python and PyTorch.
+
+## Structured data
+
+- [Profile](https://joseroberto.net/data/profile.json)
+- [Projects](https://joseroberto.net/data/projects.json)
