@@ -14,3 +14,4 @@
 
 - [Profile](https://joseroberto.net/data/profile.json)
 - [Projects](https://joseroberto.net/data/projects.json)
+- [Data contract](https://joseroberto.net/data/README.md): Field definitions, evidence levels, and limits.

@@ -66,8 +66,8 @@ except ET.ParseError as exc: errors.append(f'sitemap: {exc}')
 try:
     profile = json.loads((ROOT / 'data/profile.json').read_text())
     catalog = json.loads((ROOT / 'data/projects.json').read_text())
-    check(profile['schema_version'] == '1.0' and profile['url'] == BASE + '/' and profile['name'] in ' '.join(parsed['/'].text), 'profile: invalid or inconsistent')
-    projects = catalog['projects']; check(catalog['schema_version'] == '1.0' and len(projects) == 3, 'catalog: invalid version/count')
+    check(profile['schema_version'] == '1.1' and profile['url'] == BASE + '/' and profile['name'] in ' '.join(parsed['/'].text), 'profile: invalid or inconsistent')
+    projects = catalog['projects']; check(catalog['schema_version'] == '1.1' and len(projects) == 3, 'catalog: invalid version/count')
     check(len({x['id'] for x in projects}) == len(projects), 'catalog: duplicate IDs')
     check({x['url'] for x in projects} == {BASE + x for x in PAGES if x.endswith('.html')}, 'catalog: project URLs mismatch')
     for x in projects:

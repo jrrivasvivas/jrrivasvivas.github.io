@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "projects": [
     {
       "id": "network-analytics",
@@ -11,7 +11,31 @@
         "Python",
         "Synthetic data"
       ],
-      "status": "Concept · Case study"
+      "status": "Concept · Case study",
+      "lifecycle": "concept",
+      "business_question": "Which network alarms should an analyst investigate together?",
+      "methodology": "A proposed workflow groups synthetic events by site and time so an analyst can decide what to verify in equipment logs.",
+      "contribution": "I present the proposed workflow and illustrative synthetic events; no implementation or measured result is published.",
+      "tool_scope": "SQL and Python are proposed for the workflow; synthetic data is illustrative.",
+      "limitations": [
+        "Measured findings, a published synthetic dataset, and reproducible analysis are not yet available.",
+        "Timing alone does not establish causality."
+      ],
+      "evidence": [
+        {
+          "id": "network-analytics-case-study",
+          "type": "case_study",
+          "title": "Proposed data and method",
+          "url": "https://joseroberto.net/projects/network-analytics.html#proposed-data-method",
+          "claim_ids": [
+            "methodology"
+          ],
+          "level": "planned",
+          "verification": "not_independently_verified"
+        }
+      ],
+      "results": [],
+      "last_reviewed": "2026-11-29"
     },
     {
       "id": "infrastructure-observability",
@@ -23,7 +47,31 @@
         "WireGuard",
         "LXD"
       ],
-      "status": "Personal engineering project"
+      "status": "Personal engineering project",
+      "lifecycle": "personal_project",
+      "business_question": "What can service logs tell you when access fails?",
+      "methodology": "A personal lab explores service isolation, remote access, and event logging as inputs to diagnosis.",
+      "contribution": "I describe the personal lab and a diagnostic approach; a reproducible public demonstration is not yet available.",
+      "tool_scope": "Linux, WireGuard, and LXD are identified as areas of exploration in the personal lab.",
+      "limitations": [
+        "The diagram is conceptual and sanitized; reproducible public examples are not yet available.",
+        "The case study does not document a production deployment or measured outcome."
+      ],
+      "evidence": [
+        {
+          "id": "infrastructure-observability-case-study",
+          "type": "case_study",
+          "title": "Areas of exploration",
+          "url": "https://joseroberto.net/projects/infrastructure-observability.html#areas-of-exploration",
+          "claim_ids": [
+            "methodology"
+          ],
+          "level": "self_reported",
+          "verification": "not_independently_verified"
+        }
+      ],
+      "results": [],
+      "last_reviewed": "2026-11-29"
     },
     {
       "id": "applied-ml",
@@ -35,7 +83,31 @@
         "PyTorch",
         "Evaluation"
       ],
-      "status": "Learning lab"
+      "status": "Learning lab",
+      "lifecycle": "learning_lab",
+      "business_question": "How do you evaluate a model against a baseline?",
+      "methodology": "A proposed learning workflow separates training, validation, and test data before evaluating a model.",
+      "contribution": "I describe a learning workflow and evaluation criteria; no reproducible notebook or baseline result is published.",
+      "tool_scope": "Python and PyTorch are learning tools; evaluation is a proposed practice.",
+      "limitations": [
+        "The lab is in progress; a reproducible notebook and baseline results are pending.",
+        "No benchmark, trained model, or measured performance is published."
+      ],
+      "evidence": [
+        {
+          "id": "applied-ml-case-study",
+          "type": "case_study",
+          "title": "Proposed method",
+          "url": "https://joseroberto.net/projects/applied-ml.html#proposed-method",
+          "claim_ids": [
+            "methodology"
+          ],
+          "level": "planned",
+          "verification": "not_independently_verified"
+        }
+      ],
+      "results": [],
+      "last_reviewed": "2026-11-29"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "jose-roberto-rivas",
   "name": "Jose Roberto Rivas",
   "title": "Telecommunications Engineer",
@@ -7,5 +7,23 @@
   "summary": "I connect telecommunications, data analytics, and technical operations to solve complex infrastructure and business problems.",
   "profiles": [
     "https://www.linkedin.com/in/jrrivasvivas"
-  ]
+  ],
+  "competencies": [
+    {
+      "id": "network-operations",
+      "name": "Network operations",
+      "basis": "self_reported"
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data analysis",
+      "basis": "self_reported"
+    },
+    {
+      "id": "technical-support",
+      "name": "Technical support",
+      "basis": "self_reported"
+    }
+  ],
+  "last_reviewed": "2026-11-29"
 }
