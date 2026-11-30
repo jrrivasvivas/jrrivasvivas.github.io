@@ -16,6 +16,25 @@ class ContractTests(unittest.TestCase):
     def mutate_project(self, mutate):
         f=self.root/'data/projects.json'; data=json.loads(f.read_text());mutate(data['projects'][0]);f.write_text(json.dumps(data))
     def test_baseline_passes(self): self.assertEqual(validate(self.root),[])
+    def test_f0_legacy_field_types_and_identity_are_preserved(self):
+        profile = json.loads((self.root/'data/profile.json').read_text())
+        projects = json.loads((self.root/'data/projects.json').read_text())
+        for field in ('schema_version', 'id', 'name', 'title', 'url', 'summary'):
+            self.assertIsInstance(profile[field], str)
+        self.assertIsInstance(profile['profiles'], list)
+        self.assertTrue(all(isinstance(value, str) for value in profile['profiles']))
+        expected = {
+            'network-analytics': ('https://joseroberto.net/projects/network-analytics.html', 'Concept · Case study'),
+            'infrastructure-observability': ('https://joseroberto.net/projects/infrastructure-observability.html', 'Personal engineering project'),
+            'applied-ml': ('https://joseroberto.net/projects/applied-ml.html', 'Learning lab'),
+        }
+        self.assertEqual({p['id'] for p in projects['projects']}, set(expected))
+        for project in projects['projects']:
+            for field in ('id', 'title', 'url', 'summary', 'status'):
+                self.assertIsInstance(project[field], str)
+            self.assertEqual((project['url'], project['status']), expected[project['id']])
+            self.assertIsInstance(project['technologies'], list)
+            self.assertTrue(all(isinstance(value, str) for value in project['technologies']))
     def test_invalid_lifecycle_fails(self):
         self.mutate_project(lambda p:p.update(lifecycle='deployed')); self.assertTrue(any('lifecycle' in e for e in validate(self.root)))
     def test_unbacked_result_fails(self):
