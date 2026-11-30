@@ -6,6 +6,12 @@
 !/index.html
 !/assets/
 !/projects/
+!/data/
+!/robots.txt
+!/sitemap.xml
+!/llms.txt
+!/scripts/
+!/.github/
 
 .DS_Store
 ._*
