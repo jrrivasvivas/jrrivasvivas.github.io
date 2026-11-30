@@ -10,5 +10,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate public metadata and links
         run: python3 scripts/validate_ai_ready.py
+      - name: Validate verifiable content
+        run: python3 scripts/validate_ai_verifiable.py
+      - name: Test F1 validation rules
+        run: python3 -m unittest discover -s scripts -p "test_ai_verifiable.py"
       - name: Check whitespace
         run: git diff --check
