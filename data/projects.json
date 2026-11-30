@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "projects": [
+    {
+      "id": "network-analytics",
+      "title": "Network Fault Analytics",
+      "url": "https://joseroberto.net/projects/network-analytics.html",
+      "summary": "A proposed method for exploring how network alarms relate across time and location.",
+      "technologies": [
+        "SQL",
+        "Python",
+        "Synthetic data"
+      ],
+      "status": "Concept · Case study"
+    },
+    {
+      "id": "infrastructure-observability",
+      "title": "Linux Infrastructure & Observability",
+      "url": "https://joseroberto.net/projects/infrastructure-observability.html",
+      "summary": "A personal lab exploring Linux services, secure access, event logging, and diagnosis.",
+      "technologies": [
+        "Linux",
+        "WireGuard",
+        "LXD"
+      ],
+      "status": "Personal engineering project"
+    },
+    {
+      "id": "applied-ml",
+      "title": "Applied Machine Learning Foundations",
+      "url": "https://joseroberto.net/projects/applied-ml.html",
+      "summary": "A structured learning path for building and evaluating models with Python and PyTorch.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Evaluation"
+      ],
+      "status": "Learning lab"
+    }
+  ]
+}
